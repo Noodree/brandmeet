@@ -12,26 +12,27 @@
 <meta property="og:description" content="Send samples to weddings, office parties, run clubs and baby showers. Launching in Montreal in 2027.">
 <meta property="og:image" content="https://brandmeet.ca/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23161616'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-weight='700' font-size='18' fill='white' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<link rel="stylesheet" href="https://use.typekit.net/igk8mkr.css">
 <style>
   :root { --ink:#161616; --soft:#5c5c5c; --wash:#f1f1ef; --line:#e4e4e1; --pad:clamp(24px,5vw,72px); }
   * { box-sizing:border-box; margin:0; }
   html { -webkit-text-size-adjust:100%; }
   body { min-height:100vh; min-height:100svh; display:flex; flex-direction:column; background:#fff; color:var(--ink);
-         font:400 18px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
+         font:400 18px/1.55 degular,system-ui,-apple-system,"Segoe UI",sans-serif; -webkit-font-smoothing:antialiased; }
   a { color:inherit; }
   a:focus-visible { outline:3px solid var(--ink); outline-offset:4px; }
   header, main, footer { width:100%; max-width:1360px; margin:0 auto; padding-inline:var(--pad); }
   header { padding-block:28px; }
-  .logo { font-weight:600; font-size:24px; letter-spacing:-.03em; }
+  .logo { display:block; width:auto; height:31px; }
   main { flex:1; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); gap:clamp(40px,6vw,96px); align-items:center; padding-block:16px 40px; }
-  .status { font-size:15px; font-weight:500; color:var(--soft); margin-bottom:20px; }
-  h1 { font-weight:600; font-size:clamp(42px,5.4vw,80px); line-height:1.02; letter-spacing:-.04em; text-wrap:balance; }
+  .status { font-size:16px; color:var(--soft); margin-bottom:20px; }
+  h1 { font-family:degular-display,degular,system-ui,sans-serif; font-weight:700; font-size:clamp(42px,5.4vw,80px); line-height:1.02; letter-spacing:-.02em; text-wrap:balance; }
   .lead { margin-top:28px; max-width:31em; font-size:clamp(18px,1.4vw,20px); color:var(--soft); text-wrap:pretty; }
-  .cta { display:inline-block; margin-top:36px; padding:17px 30px; border-radius:999px; background:var(--ink); color:#fff; font-weight:600; font-size:17px; line-height:1.2; text-decoration:none; transition:background .15s; }
+  .cta { display:inline-block; margin-top:36px; padding:17px 30px; border-radius:999px; background:var(--ink); color:#fff; font-weight:500; font-size:18px; line-height:1.2; text-decoration:none; transition:background .15s; }
   .cta:hover { background:#3a3a3a; }
   .photo { aspect-ratio:4/5; width:100%; max-height:calc(100svh - 200px); min-height:420px; border-radius:28px; overflow:hidden; background:var(--wash); display:grid; place-items:center; color:#6b6b6b; font-size:15px; }
   .photo img { width:100%; height:100%; object-fit:cover; display:block; }
@@ -45,7 +46,7 @@
 </style>
 </head>
 <body>
-  <header><span class="logo">BrandMeet</span></header>
+  <header><img class="logo" src="logo.svg" width="185" height="31" alt="BrandMeet"></header>
   <main>
     <div>
       <p class="status">Launching in Montreal in 2027</p>
